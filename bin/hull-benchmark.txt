@@ -1,0 +1,7 @@
+Synthetic hull benchmark GPU: NVIDIA GeForce RTX 5060
+Empty interaction history (ocean baseline):
+Synthetic 1080p GPU water pass including scene copy and target clears: 1.182 ms (64 draws; not in-game frame time)
+PASS actual D3D11 immediate water draw, above water: 1420068 finite shaded pixels
+Four moving hulls, 12628 surface parcels and 654 spray parcels:
+Synthetic 1080p GPU water pass including scene copy and target clears: 1.711 ms (64 draws; not in-game frame time)
+PASS actual D3D11 immediate water draw, above water: 1420068 finite shaded pixels

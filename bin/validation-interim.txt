@@ -1,0 +1,122 @@
+Interim validation on .NET 10.0.12; Harmony 2.4.2.0
+PASS configuration validation, XML serialization and previous-version settings
+PASS ownership handshake, capacity, expiry and unload
+PASS sealed-compartment mailbox validation, commit and withdrawal
+PASS fixed topology, shader layout and large-world coordinates (33153 vertices, 65536 triangles)
+PASS seamless surface detail and analytic normals
+PASS stock Water Mod draw ownership: take over, hand back, re-add, removal and release
+PASS stock Water Mod 3.23 bindings against its compiled scripts: accessors, real depth function within 4.21E-08 m of the shader's surface, draw list ownership
+PASS bridge-or-stock dispatch: stock 3.23 driven directly, the published SmartWater scripts keep their bridge
+PASS hull ownership, fallback, world-space history, large coordinates, invalid data, budgets, lifetime and motion-driven spray
+PASS actual contact search on a rotated/pitched hull: surface following, exterior boundary refinement and bounded cell queries
+PASS measured contour normals, reversed winding, degenerate contacts and flank spray rejection
+PASS actual grid callback, wake/splash constructors and GPU splash interception against StockWaterMod.dll
+PASS actual grid callback, wake/splash constructors and GPU splash interception against SmartWaterMod.dll
+PASS shader discovery with Pulsar Preloader assembly paths
+PASS render, early-pass, stock-mod draw and all three lifecycle Harmony hooks against the installed game
+PASS ocean shaders: VS 12916 bytes; PS 57896 bytes; early-pass PS 51672 bytes
+Pixel shader static instructions: 1563, temporary registers: 25
+PASS native state restoration from engine shadow state
+PASS field and spray HLSL compilation (four entry points)
+PASS GPU foam mass, age, drift and hull direction across both interaction targets
+PASS actual D3D11 immediate water draw, above water: 586696 finite shaded pixels
+PASS actual D3D11 immediate water draw, above water: 586696 finite shaded pixels
+PASS actual D3D11 immediate water draw, above water: 402564 finite shaded pixels
+PASS actual D3D11 immediate water draw, above water: 402564 finite shaded pixels
+PASS actual D3D11 immediate water draw, above water: 402564 finite shaded pixels
+PASS low-light adjustment leaves daylight unchanged
+PASS actual D3D11 immediate water draw, above water: 402564 finite shaded pixels
+PASS actual D3D11 immediate water draw, above water: 402564 finite shaded pixels
+PASS actual D3D11 immediate water draw, above water: 402564 finite shaded pixels
+PASS dusk hull contrast: +112.2%, unchanged coverage and bounded lighting
+PASS actual D3D11 immediate water draw, above water: 402564 finite shaded pixels
+PASS actual D3D11 immediate water draw, above water: 402564 finite shaded pixels
+PASS actual D3D11 immediate water draw, above water: 402564 finite shaded pixels
+PASS ambient-only hull contrast: +135.5%, unchanged coverage and bounded lighting
+PASS actual D3D11 immediate water draw, above water: 402564 finite shaded pixels
+PASS hull foam and spray respond to the engine ambient lighting control
+PASS actual D3D11 immediate water draw, above water: 402564 finite shaded pixels
+PASS actual D3D11 immediate water draw, above water: 402564 finite shaded pixels
+PASS actual D3D11 immediate water draw, above water: 402564 finite shaded pixels
+PASS completely dark water, foam and spray remain non-emissive
+PASS actual D3D11 deferred water draw, above water: 586696 finite shaded pixels
+PASS actual D3D11 immediate water draw, above water: 402564 finite shaded pixels
+PASS actual D3D11 immediate water draw, above water: 402564 finite shaded pixels
+PASS actual D3D11 immediate water draw, above water: 365088 finite shaded pixels
+PASS actual D3D11 immediate water draw, above water: 586696 finite shaded pixels
+PASS actual D3D11 immediate water draw, above water: 392097 finite shaded pixels
+PASS actual D3D11 immediate water draw, above water: 392097 finite shaded pixels
+PASS actual D3D11 immediate water draw, above water: 392097 finite shaded pixels
+PASS integrated hull field and spray: 74255 changed channels; identical immediate/deferred results; animation after emission stops, history expiry, device recreation; 5168 spray channels with zero opaque-hull leaks
+PASS WARP GPU vs existing CPU wave sampler (512 samples): max error 0.00012937, derivative 6.3312E-06
+PASS actual D3D11 immediate water draw, above water: 79872 finite shaded pixels
+PASS actual D3D11 immediate water draw, underwater: 117248 finite shaded pixels
+PASS actual D3D11 immediate water draw, above water: 79872 finite shaded pixels
+PASS actual D3D11 immediate water draw, above water: 79427 finite shaded pixels
+PASS sealed-compartment mask on the GPU surface: 445 pixels removed over the hull, the open well keeps water, nothing changed elsewhere
+PASS actual D3D11 immediate water draw, above water: 69196 finite shaded pixels
+PASS actual D3D11 immediate water draw, above water: 69196 finite shaded pixels
+PASS atmospheric scattering on the water: 63204 distant channels brightened (mean +0.0814), near water and everything below 1 km untouched
+PASS actual D3D11 immediate water draw, above water: 69196 finite shaded pixels
+PASS actual D3D11 immediate water draw, above water: 44210 finite shaded pixels
+PASS early water pass: 69196 pixels drawn with depth into the lit scene (coverage mismatch 0, depth mismatch 0); 1 km split: 24986 far + 44210 near, no overlap, 0 gap pixels
+PASS actual D3D11 deferred water draw, above water: 79872 finite shaded pixels
+PASS actual D3D11 deferred water draw, underwater: 117248 finite shaded pixels
+PASS actual D3D11 immediate water draw, above water: 109721 finite shaded pixels
+PASS moving ripples and foam in synthetic shoreline fixture
+PASS actual D3D11 immediate water draw, above water: 109721 finite shaded pixels
+PASS actual D3D11 immediate water draw, above water: 90489 finite shaded pixels
+PASS moving ripples and foam in synthetic shoreline fixture
+PASS actual D3D11 immediate water draw, above water: 90489 finite shaded pixels
+PASS sloping beach foam coverage: band 0.782, rim 0.764, 22054 deep pixels clear
+PASS actual D3D11 immediate water draw, above water: 109737 finite shaded pixels
+PASS sloping beach foam coverage: band 0.814, rim 0.782, 22054 deep pixels clear
+PASS moving ripples and foam in synthetic shoreline fixture
+PASS actual D3D11 immediate water draw, above water: 109737 finite shaded pixels
+PASS steep rock foam coverage: band 0.410, rim 0.768, 80560 deep pixels clear
+PASS actual D3D11 immediate water draw, above water: 90825 finite shaded pixels
+PASS steep rock foam coverage: band 0.382, rim 0.759, 80560 deep pixels clear
+PASS moving ripples and foam in synthetic shoreline fixture
+PASS actual D3D11 immediate water draw, above water: 90825 finite shaded pixels
+PASS steep rock foam disabled: band 0.000, rim 0.000, 80560 deep pixels clear
+PASS actual D3D11 immediate water draw, above water: 90825 finite shaded pixels
+PASS steep rock foam disabled: band 0.000, rim 0.000, 80560 deep pixels clear
+PASS actual D3D11 immediate water draw, above water: 90825 finite shaded pixels
+PASS body color at 1x sunlight, scattering 0.12: peak 0.001581, budget 0.003126
+PASS actual D3D11 immediate water draw, above water: 79872 finite shaded pixels
+PASS body color at 32x sunlight, scattering 0.12: peak 0.031319, budget 0.070430
+PASS actual D3D11 immediate water draw, above water: 79872 finite shaded pixels
+PASS body color at 32x sunlight, scattering 0: peak 0.000000, budget 0.000000
+PASS actual D3D11 immediate water draw, above water: 79872 finite shaded pixels
+PASS actual D3D11 immediate water draw, above water: 147456 finite shaded pixels
+PASS actual D3D11 immediate water draw, above water: 147456 finite shaded pixels
+Stability camera translation, 1000 m view: normal error 0.000164, foam error 0.000002, mean foam 0.002209
+PASS stable high-wave normals and foam: camera translation, 1000 m view
+PASS actual D3D11 immediate water draw, above water: 147456 finite shaded pixels
+Stability mesh density, 1000 m view: normal error 0.000132, foam error 0.000002, mean foam 0.002286
+PASS stable high-wave normals and foam: mesh density, 1000 m view
+PASS actual D3D11 immediate water draw, above water: 147456 finite shaded pixels
+PASS actual D3D11 immediate water draw, above water: 147456 finite shaded pixels
+PASS actual D3D11 immediate water draw, above water: 147456 finite shaded pixels
+Stability camera translation, 6000 m view: normal error 0.000158, foam error 0.000006, mean foam 0.002231
+PASS stable high-wave normals and foam: camera translation, 6000 m view
+PASS actual D3D11 immediate water draw, above water: 147456 finite shaded pixels
+Stability mesh density, 6000 m view: normal error 0.000119, foam error 0.000004, mean foam 0.002246
+PASS stable high-wave normals and foam: mesh density, 6000 m view
+PASS actual D3D11 immediate water draw, above water: 147456 finite shaded pixels
+PASS actual D3D11 immediate water draw, above water: 99418 finite shaded pixels
+PASS actual D3D11 immediate water draw, above water: 99271 finite shaded pixels
+Stability distant angled mesh density, altitude 30: normal error 0.000794, foam error 0.000003, mean foam 0.001764
+PASS stable high-wave normals and foam: distant angled mesh density, altitude 30
+PASS actual D3D11 immediate water draw, above water: 100700 finite shaded pixels
+PASS actual D3D11 immediate water draw, above water: 93095 finite shaded pixels
+PASS actual D3D11 immediate water draw, above water: 93083 finite shaded pixels
+Stability distant angled mesh density, altitude 200: normal error 0.000119, foam error 0.000002, mean foam 0.002123
+PASS stable high-wave normals and foam: distant angled mesh density, altitude 200
+PASS actual D3D11 immediate water draw, above water: 93096 finite shaded pixels
+PASS actual D3D11 immediate water draw, above water: 67286 finite shaded pixels
+PASS actual D3D11 immediate water draw, above water: 67276 finite shaded pixels
+Stability distant angled mesh density, altitude 2000: normal error 0.000005, foam error 0.000000, mean foam 0.001762
+PASS stable high-wave normals and foam: distant angled mesh density, altitude 2000
+PASS actual D3D11 immediate water draw, above water: 67286 finite shaded pixels
+All offline renderer validations passed. These are not in-game performance measurements.

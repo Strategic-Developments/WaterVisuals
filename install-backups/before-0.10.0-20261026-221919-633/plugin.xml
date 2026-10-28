@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PluginData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <!-- Metadata for a prebuilt LOCAL plugin; no remote repository is registered. -->
+  <Id>WaterMod.WaterVisuals.Local.V1</Id>
+  <FriendlyName>Water Visuals (local preview)</FriendlyName>
+  <Author>WaterMod local development</Author>
+  <Tooltip>GPU ocean, animated hull wash, persistent wakes, turbulent foam and lit ballistic spray.</Tooltip>
+  <Description>Works with the Water Mod: the SmartWater scripts through their renderer bridge, or the stock Water Mod 3.23 (Workshop 2200451495) directly. Space Engineers 1, Windows Direct3D 11, Pulsar Legacy or Interim (.NET 10). Uses Pulsar's runtime-specific Harmony. Disable this plugin to use the original water renderer.</Description>
+  <Runtimes>CLR;CoreCLR</Runtimes>
+  <Platforms>Windows</Platforms>
+</PluginData>

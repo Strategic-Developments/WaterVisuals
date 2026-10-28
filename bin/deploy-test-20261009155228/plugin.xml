@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PluginData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <!-- Metadata for a prebuilt LOCAL plugin; no remote repository is registered. -->
+  <Id>WaterMod.WaterVisuals.Local.V1</Id>
+  <FriendlyName>Water Visuals (local preview)</FriendlyName>
+  <Author>WaterMod local development</Author>
+  <Tooltip>GPU water surface with reflection, refraction, absorption and foam.</Tooltip>
+  <Description>Requires the matching Water Mod scripts with RegisterSurfaceRendererV1. Windows Direct3D 11, Space Engineers 1 on .NET Framework. Offline-tested preview; in-game visual and performance validation pending. Disable this plugin to use the original water renderer.</Description>
+  <Runtimes>CLR</Runtimes>
+  <Platforms>Windows</Platforms>
+</PluginData>

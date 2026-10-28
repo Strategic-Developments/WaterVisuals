@@ -1,0 +1,12 @@
+Synthetic benchmark GPU: NVIDIA GeForce RTX 5060
+Synthetic 1080p GPU water pass including scene copy and target clears: 1.151 ms (64 draws; not in-game frame time)
+PASS actual WARP immediate water draw, above water: 1417207 finite shaded pixels
+Synthetic benchmark GPU: NVIDIA GeForce RTX 5060
+Synthetic 1080p GPU water pass including scene copy and target clears: 1.087 ms (64 draws; not in-game frame time)
+PASS actual WARP immediate water draw, above water: 1417207 finite shaded pixels
+Synthetic benchmark GPU: NVIDIA GeForce RTX 5060
+Synthetic 1080p GPU water pass including scene copy and target clears: 1.130 ms (64 draws; not in-game frame time)
+PASS actual WARP immediate water draw, above water: 1417207 finite shaded pixels
+Synthetic benchmark GPU: NVIDIA GeForce RTX 5060
+Synthetic 1080p GPU water pass including scene copy and target clears: 1.100 ms (64 draws; not in-game frame time)
+PASS actual WARP immediate water draw, above water: 1417207 finite shaded pixels

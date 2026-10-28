@@ -1,0 +1,8 @@
+PASS actual WARP immediate water draw, above water: 147456 finite shaded pixels
+PASS actual WARP immediate water draw, above water: 147456 finite shaded pixels
+Stability camera translation, 1000 m view: normal error 0.025247, foam error 0.000390, mean foam 0.001220
+System.Exception: Camera/grid changed the frozen water field: camera translation, 1000 m view
+   at WaterVisuals.Tests.OffscreenTests.CompareStability(Single[] first, Single[] second, Int32 shift, String name)
+   at WaterVisuals.Tests.OffscreenTests.StabilityTests(Device device, Byte[] vertex, Byte[] pixel, Byte[] diagnostic, String root)
+   at WaterVisuals.Tests.Program.Stability(String shaders, String output)
+   at WaterVisuals.Tests.Program.Main(String[] args)
